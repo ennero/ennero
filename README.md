@@ -1,6 +1,12 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Enner+Mendizabal+%F0%9F%91%8B;Ingenier%C3%ADa+en+Ciencias+y+Sistemas+%40+USAC)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Enner+Mendizabal+%F0%9F%91%8B;Ingenier%C3%ADa+en+Ciencias+y+Sistemas+%40+USAC" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0284C7&center=true&vCenter=true&width=750&lines=Enner+Mendizabal+%F0%9F%91%8B;Ingenier%C3%ADa+en+Ciencias+y+Sistemas+%40+USAC" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0284C7&center=true&vCenter=true&width=750&lines=Enner+Mendizabal+%F0%9F%91%8B;Ingenier%C3%ADa+en+Ciencias+y+Sistemas+%40+USAC" alt="Typing SVG" />
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/enner-mendizabal">
@@ -40,14 +46,14 @@
   </thead>
   <tbody>
     <tr>
-      <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ennero&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=dark" /><img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ennero&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=default" width="100%" /></picture></td>
-      <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=ennero&show_icons=true&theme=dark" /><img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ennero&show_icons=true&theme=default" width="100%" /></picture></td>
+      <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ennero/ennero/output/github-top-langs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ennero/ennero/output/github-top-langs-light.svg" /><img alt="Lenguajes más usados" src="https://raw.githubusercontent.com/ennero/ennero/output/github-top-langs-light.svg" width="100%" /></picture></td>
+      <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ennero/ennero/output/github-stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ennero/ennero/output/github-stats-light.svg" /><img alt="Estadísticas de GitHub" src="https://raw.githubusercontent.com/ennero/ennero/output/github-stats-light.svg" width="100%" /></picture></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
-      <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ennero&theme=github_dark" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ennero&theme=default" width="100%" /></picture></td>
-      <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ennero&theme=dark&hide_border=false" /><img src="https://streak-stats.demolab.com/?user=ennero&theme=default&hide_border=false" width="100%" /></picture></td>
+      <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ennero&theme=github_dark" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ennero&theme=default" /><img alt="Repositorios por lenguaje" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ennero&theme=default" width="100%" /></picture></td>
+      <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ennero&theme=github-dark-blue&background=0d1117&border=2e343b&stroke=2e343b&hide_border=false" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ennero&theme=default&background=ffffff&border=e4e2e2&hide_border=false" /><img alt="Racha de contribuciones" src="https://streak-stats.demolab.com/?user=ennero&theme=default&background=ffffff&border=e4e2e2&hide_border=false" width="100%" /></picture></td>
     </tr>
   </tbody>
 </table>

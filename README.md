@@ -9,17 +9,28 @@
 </a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/enner-mendizabal">
+  <a href="https://www.linkedin.com/in/ennero/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:deennerparaprobar@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  <a href="mailto:contact@ennero.dev">
+    <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" />
   </a>
   <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Guatemala-007ACC?style=for-the-badge&logo=google-maps&logoColor=white" alt="Ubicación" />
   <img src="https://komarev.com/ghpvc/?username=ennero&style=for-the-badge&color=0284C7&label=Visitas" alt="Visitas" />
 </p>
 
 </div>
+
+Desarrollo aplicaciones web y herramientas para desarrolladores en Guatemala. [Portafolio · ennero.dev](https://ennero.dev) · [LeyesGuatemala](https://leyesguatemala.com)
+
+## Inteligencia artificial aplicada
+
+Dos proyectos en equipo del curso de Inteligencia Artificial 1 en la USAC.
+
+| Proyecto | Mi aporte | Código |
+| --- | --- | --- |
+| [Robotín](https://github.com/DavidBarrios45/IA1-Proyecto2_GRUPO7_VACDIC2026) · Python y MCP | Ajusté la lógica del agente y añadí pruebas para detectar confirmaciones falsas y evitar que se cancelara una cita distinta de la solicitada. | [Cambios y pruebas](https://github.com/DavidBarrios45/IA1-Proyecto2_GRUPO7_VACDIC2026/commit/e1eae0eca1c99f28cbf3efcb1c525774bc44dfa321567f0e6cdd12dbc6dfd6c6) |
+| [Logic Detective](https://github.com/ennero/IA1-Proyecto1_GRUPO7_VACDIC2026) · SWI-Prolog y Python | Trabajé en la exportación de expedientes y en las reglas que exigen evidencia suficiente antes de cerrar un caso simulado. | [Cambios en el proyecto](https://github.com/ennero/IA1-Proyecto1_GRUPO7_VACDIC2026/commit/84cc604665f7079e7d37c75375c54d5f6dd7d3af) |
 
 ---
 

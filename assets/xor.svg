@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="132" viewBox="0 0 800 132" role="img" aria-label="1 XOR 1 = ?">
+<style>
+text{font: bold 24px monospace;fill:#fff5e7;text-anchor:middle}
+.flow{stroke-dasharray:6 14;animation:run 2s linear infinite}
+@keyframes run{to{stroke-dashoffset:-80}}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+<rect width="800" height="132" rx="12" fill="#16252b"/>
+<g fill="none" stroke="#ff957b" stroke-width="3">
+<path class="flow" d="M164 36H325M164 96H325M465 66H640"/>
+<path d="M300 15Q350 66 300 117M316 15Q366 66 316 117Q430 117 470 66Q430 15 316 15Z" fill="#214147"/>
+<circle cx="665" cy="66" r="34" stroke="#85cfc3"/>
+</g>
+<text x="116" y="44">A = 1</text><text x="116" y="104">B = 1</text>
+<text x="391" y="74">XOR</text><text x="665" y="74">?</text>
+</svg>

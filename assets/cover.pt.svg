@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-labelledby="title desc">
+<title id="title">Enner Mendizabal · Desenvolvedor full stack</title>
+<desc id="desc">Desenvolvedor full stack na Guatemala</desc>
+<style>
+text{font-family:Arial,sans-serif;fill:#fff5e7}
+.mono{font:17px monospace;letter-spacing:2px;fill:#ff957b}
+.layer{animation:lift 7s ease-in-out infinite}
+.base{animation:drop 7s ease-in-out infinite}
+.pulse{animation:blink 1.1s steps(2,end) infinite}
+.orbit{stroke-dasharray:4 12;animation:trail 14s linear infinite}
+.type{animation:reveal 8s steps(24,end) infinite}
+@keyframes lift{0%,20%,85%,100%{transform:translateY(0)}45%,60%{transform:translateY(-22px)}}
+@keyframes drop{0%,20%,85%,100%{transform:translateY(0)}45%,60%{transform:translateY(22px)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes trail{to{stroke-dashoffset:-160}}
+@keyframes reveal{0%,94%,100%{transform:translateX(0)}10%,80%{transform:translateX(340px)}}
+@media(prefers-reduced-motion:reduce){.layer,.base,.pulse,.orbit,.type{animation:none}.type{transform:translateX(340px)}}
+</style>
+<defs>
+<pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#61747b"/></pattern>
+<g id="slice" stroke="#16252b" stroke-width="3.5" stroke-linejoin="round">
+ <path d="M0 -42 75 0 0 42 -75 0Z" fill="#fff0d7"/>
+ <path d="M-75 0 0 42V72L-75 30Z" fill="#ff795b"/>
+ <path d="M75 0 0 42V72L75 30Z" fill="#459e9a"/>
+ <path d="M-50 -14 25 28V58M-25 -28 50 14V44M50 -14 -25 28V58M25 -28 -50 14V44" fill="none"/>
+</g>
+<clipPath id="box"><rect width="415" height="40"/></clipPath>
+</defs>
+<rect width="960" height="260" rx="18" fill="#16252b"/>
+<rect x="595" y="12" width="350" height="236" fill="url(#grid)" opacity=".55"/>
+<text x="46" y="58" class="mono">GUATEMALA  /  ENNERO.DEV</text>
+<text x="42" y="133" font-size="63" font-weight="700" letter-spacing="-2.6">Enner Mendizabal<tspan fill="#ff795b">.</tspan></text>
+<g transform="translate(46 162)" clip-path="url(#box)">
+ <text y="27" font-family="monospace" style="font:23px monospace">Desenvolvedor full stack</text>
+ <g class="type"><rect width="425" height="40" fill="#16252b"/><path class="pulse" stroke="#ff795b" stroke-width="3" d="M2 6v26"/></g>
+</g>
+<g transform="translate(773 130)">
+<ellipse class="orbit" rx="160" ry="58" transform="rotate(-24)" stroke="#ffad91" stroke-width="2" fill="none"/>
+<g transform="translate(0 15)"><g class="base"><use href="#slice"/></g></g>
+<use href="#slice" y="-15"/>
+<g transform="translate(0 -45)"><g class="layer"><use href="#slice"/></g></g>
+</g>
+</svg>

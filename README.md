@@ -12,11 +12,19 @@ Estudio **Ingeniería en Ciencias y Sistemas en la Universidad de San Carlos de 
 
 En el Departamento de Matemática de la USAC combino dos trabajos. Soy auxiliar de cátedra y participo en la renovación del portal con **Next.js, React y TypeScript**. Allí integré una [calculadora de tablas de verdad](https://mate.ingenieria.usac.edu.gt/herramientas/tabla-verdad) que muestra los resultados intermedios de cada expresión.
 
+<div align="center">
+
 **[Proyectos](#proyectos) · [Inteligencia artificial](#inteligencia-artificial-en-equipo) · [Sistemas](#sistemas-y-compiladores) · [Tecnologías](#tecnologías) · [Actividad](#actividad-en-github)**
 
-## LeyesGuatemala · Código abierto
+</div>
+
+<h2 align="center">LeyesGuatemala · Código abierto</h2>
+
+<div align="center">
 
 [**Consultar la biblioteca ↗**](https://leyesguatemala.com/) &nbsp; · &nbsp; [Código fuente](https://github.com/ennero/leyesguatemala-open) &nbsp; · &nbsp; [Cómo contribuir](https://github.com/ennero/leyesguatemala-open/blob/main/CONTRIBUTING.md)
+
+</div>
 
 Creé esta biblioteca gratuita para consultar leyes de Guatemala. Uno de los retos fue enlazar artículos dentro de documentos escaneados. Cuando cambia la edición, la misma página puede contener otro artículo.
 
@@ -24,9 +32,13 @@ Creé esta biblioteca gratuita para consultar leyes de Guatemala. Uno de los ret
 - **Lectura.** Cada página verificada queda asociada a la huella del PDF. Si falta verificarla, el lector avisa.
 - **Actualización.** Una herramienta en Rust detecta cambios en las fuentes para su revisión.
 
+<div align="center">
+
 `Next.js` · `TypeScript` · `PostgreSQL` · `Rust` · `Cloudflare` · [Apache 2.0](https://github.com/ennero/leyesguatemala-open/blob/main/LICENSE)
 
-## Proyectos
+</div>
+
+<h2 align="center">Proyectos</h2>
 
 | Proyecto | Qué desarrollé | Tecnologías |
 | --- | --- | --- |
@@ -36,7 +48,7 @@ Creé esta biblioteca gratuita para consultar leyes de Guatemala. Uno de los ret
 | [Datos de mundiales](https://github.com/ennero/bases2_proyecto1) | Automaticé la extracción y normalización de resultados para generar reportes. | Python, SQL Server, Docker |
 | [LogiTrans](https://github.com/ennero/AYD2_B_1S2026_PROYECTO_G2) | Colaboré en una plataforma para gestionar fletes, despachos y facturación electrónica. | Next.js, NestJS, PostgreSQL, RabbitMQ |
 
-## Inteligencia artificial en equipo
+<h2 align="center">Inteligencia artificial en equipo</h2>
 
 Estos proyectos universitarios me permitieron trabajar con distintos enfoques de IA, desde las reglas explícitas de Prolog hasta agentes que ejecutan acciones mediante herramientas.
 
@@ -46,7 +58,7 @@ Estos proyectos universitarios me permitieron trabajar con distintos enfoques de
 | [Logic Detective](https://github.com/ennero/IA1-Proyecto1_GRUPO7_VACDIC2026) · SWI-Prolog y Python | Trabajé en la exportación de expedientes y en las reglas que exigen evidencia suficiente antes de cerrar un caso simulado. | [Cambios en el proyecto](https://github.com/ennero/IA1-Proyecto1_GRUPO7_VACDIC2026/commit/84cc604665f7079e7d37c75375c54d5f6dd7d3af) |
 | [Agente de ventas](https://github.com/DavidVelasquez77/AgentePractica1_G1) · Python y Google ADK | Trabajé en la extracción y transformación de datos, las herramientas de análisis mediante MCP y el chat web. | [Mis contribuciones](https://github.com/DavidVelasquez77/AgentePractica1_G1/commits?author=ennero) |
 
-## Sistemas y compiladores
+<h2 align="center">Sistemas y compiladores</h2>
 
 **[JavaLang · De Java a ARM64](https://github.com/ennero/OLC2_Proyecto2_202302220)**
 
@@ -60,7 +72,9 @@ Un módulo del kernel registra actividad de procesos y archivos. Un servicio en 
 
 Construí discos virtuales en Go y una consola en Vue para crear particiones. Los diagramas permiten seguir el recorrido desde un directorio hasta los bloques que guardan sus datos.
 
-## Tecnologías
+<h2 align="center">Tecnologías</h2>
+
+<div align="center">
 
 ### Desarrollo web
 
@@ -78,13 +92,15 @@ También trabajo con **SQL Server** para reportes, **Pandas** para preparar dato
 
 En [ennero.dev](https://ennero.dev) uso Playwright para comprobar la navegación, el cambio de idioma y los enlaces antes del despliegue.
 
-## Formación e idiomas
+</div>
+
+<h2 align="center">Formación e idiomas</h2>
 
 - **USAC · Facultad de Ingeniería.** Segundo lugar en el Premio a la Excelencia Académica en mi categoría de créditos en 2024 y 2025.
 - **Automatización.** Formación de 80 horas en UiPath y automatización con agentes, con Dream to Succeed.
 - **Idiomas.** Español nativo, inglés profesional con experiencia como intérprete en Global Brigades y portugués B1 por CALUSAC.
 
-## Actividad en GitHub
+<h2 align="center">Actividad en GitHub</h2>
 
 <div align="center">
 

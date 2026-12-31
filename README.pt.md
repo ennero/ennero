@@ -42,25 +42,6 @@ Criei esta biblioteca gratuita de leis da Guatemala. Em uma nova edição, um me
 | [Dados das Copas do Mundo](https://github.com/ennero/bases2_proyecto1) | Automatizei a extração e a normalização dos resultados para gerar relatórios. | Python, SQL Server, Docker |
 | [LogiTrans](https://github.com/ennero/AYD2_B_1S2026_PROYECTO_G2) | Colaborei em uma plataforma de gestão de fretes, despachos e faturamento eletrônico. | Next.js, NestJS, PostgreSQL, RabbitMQ |
 
-<div align="center">
-
-![1 XOR 1 = ?](assets/xor.svg)
-
-</div>
-
-<details>
-<summary><b>Qual é o resultado de XOR quando as duas entradas valem 1? Confira a resposta.</b></summary>
-
-**0.** XOR só acende quando as entradas são diferentes. Mude B para 0 e depois troque o operador por AND.
-
-</details>
-
-<div align="center">
-
-[Testar o circuito ↗](https://ennero.dev/#logic-demo)
-
-</div>
-
 <h2 align="center">Projetos de IA em equipe</h2>
 
 - **[Robotín](https://github.com/DavidBarrios45/IA1-Proyecto2_GRUPO7_VACDIC2026)** · Ajustei a lógica do agente em Python e escrevi testes para identificar confirmações falsas e cancelamentos da consulta errada. [Ver contribuições](https://github.com/DavidBarrios45/IA1-Proyecto2_GRUPO7_VACDIC2026/commit/e1eae0eca1c99f28cbf3efcb1c525774bc44dfa321567f0e6cdd12dbc6dfd6c6)

@@ -42,25 +42,6 @@ I built this free library of Guatemalan law. Scanned documents presented a chall
 | [World Cup data](https://github.com/ennero/bases2_proyecto1) | Automated results extraction and normalization for reporting. | Python, SQL Server, Docker |
 | [LogiTrans](https://github.com/ennero/AYD2_B_1S2026_PROYECTO_G2) | Worked with a team on freight, dispatch and electronic invoicing workflows. | Next.js, NestJS, PostgreSQL, RabbitMQ |
 
-<div align="center">
-
-![1 XOR 1 = ?](assets/xor.svg)
-
-</div>
-
-<details>
-<summary><b>What does XOR return when both inputs are 1? Reveal the answer.</b></summary>
-
-**0.** XOR lights up only when the inputs differ. Try setting B to 0, then switch to AND.
-
-</details>
-
-<div align="center">
-
-[Try the circuit ↗](https://ennero.dev/#logic-demo)
-
-</div>
-
 <h2 align="center">AI team projects</h2>
 
 - **[Robotín](https://github.com/DavidBarrios45/IA1-Proyecto2_GRUPO7_VACDIC2026)** · I adjusted the Python agent’s logic and wrote tests for unverified confirmations and cancellations targeting the wrong appointment. [View contributions](https://github.com/DavidBarrios45/IA1-Proyecto2_GRUPO7_VACDIC2026/commit/e1eae0eca1c99f28cbf3efcb1c525774bc44dfa321567f0e6cdd12dbc6dfd6c6)

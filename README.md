@@ -54,25 +54,6 @@ Creé esta biblioteca gratuita para consultar leyes de Guatemala. Uno de los ret
 | [Datos de mundiales](https://github.com/ennero/bases2_proyecto1) | Automaticé la extracción y normalización de resultados para generar reportes. | Python, SQL Server, Docker |
 | [LogiTrans](https://github.com/ennero/AYD2_B_1S2026_PROYECTO_G2) | Colaboré en una plataforma para gestionar fletes, despachos y facturación electrónica. | Next.js, NestJS, PostgreSQL, RabbitMQ |
 
-<div align="center">
-
-![1 XOR 1 = ?](assets/xor.svg)
-
-</div>
-
-<details>
-<summary><b>¿Qué devuelve XOR si ambas entradas valen 1? Abrí para comprobarlo.</b></summary>
-
-**0.** XOR solo se enciende cuando las entradas son diferentes. Probá cambiar B a 0 y luego cambiá el operador a AND.
-
-</details>
-
-<div align="center">
-
-[Probar el circuito ↗](https://ennero.dev/#logic-demo)
-
-</div>
-
 <h2 align="center">Inteligencia artificial en equipo</h2>
 
 Estos proyectos universitarios me permitieron trabajar con distintos enfoques de IA, desde las reglas explícitas de Prolog hasta agentes que ejecutan acciones mediante herramientas.
